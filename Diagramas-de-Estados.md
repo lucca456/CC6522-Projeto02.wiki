@@ -16,6 +16,10 @@
 ## Diagrama de Estados Sensores
 ![image](https://user-images.githubusercontent.com/72107179/205176709-ec051c62-1d45-423e-af04-84db2dbf3efd.png)
 
+## Diagrama de Estados Painel Externo
+![image](https://user-images.githubusercontent.com/72107179/205178292-f182750c-159d-4495-a333-bddc26fa510b.png)
+
+
 
 
 
