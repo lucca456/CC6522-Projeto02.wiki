@@ -10,5 +10,9 @@
 ## Diagrama de Estados Sala de Controle
 ![image](https://user-images.githubusercontent.com/72107179/205175743-dac21f44-b333-41a9-98c8-f88c0c3cd469.png)
 
+## Diagrama de Estados Logs
+![image](https://user-images.githubusercontent.com/72107179/205176206-da9201e6-c950-45c6-9ca0-e309ae1cbe16.png)
+
+
 
 
