@@ -7,4 +7,8 @@
 ## Diagrama de Estados Usuário Master
 ![image](https://user-images.githubusercontent.com/72107179/205173869-31f17678-8fb4-4907-b407-05725a5c6bfa.png)
 
+## Diagrama de Estados Sala de Controle
+![image](https://user-images.githubusercontent.com/72107179/205175743-dac21f44-b333-41a9-98c8-f88c0c3cd469.png)
+
+
 
