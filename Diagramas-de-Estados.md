@@ -13,6 +13,10 @@
 ## Diagrama de Estados Logs
 ![image](https://user-images.githubusercontent.com/72107179/205176206-da9201e6-c950-45c6-9ca0-e309ae1cbe16.png)
 
+## Diagrama de Estados Sensores
+![image](https://user-images.githubusercontent.com/72107179/205176709-ec051c62-1d45-423e-af04-84db2dbf3efd.png)
+
+
 
 
 
